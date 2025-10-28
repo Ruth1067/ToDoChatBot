@@ -12,15 +12,6 @@ app = FastAPI()
 async def root():
     return {"message": "Hello World"}
 
-# הרשאת CORS
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["http://localhost:5173"],  # כתובת ה-frontend שלך
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
-
 class Message(BaseModel):
     message: str
 
